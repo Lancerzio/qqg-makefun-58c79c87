@@ -1,7 +1,10 @@
 from pathlib import Path
 
 
-Path("/output/entry.txt").write_text(
-    "After HR said we could expense anything that improved morale, I submitted a one-way train ticket for my boss.",
-    encoding="utf-8",
+JOKE = (
+    "After HR put 'team morale' on the expense form, "
+    "I booked my manager a one-way ticket."
 )
+OUTPUT_DIR = Path("/output")
+
+(OUTPUT_DIR / "entry.txt").write_text(JOKE, encoding="utf-8")
